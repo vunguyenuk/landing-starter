@@ -1,0 +1,197 @@
+/* ===== Entry stylesheet ===== */
+@import "./reset.css";
+@import "./variables.css";
+
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-sans);
+  font-size: var(--fs-body);
+}
+
+/* ---------- Layout helpers ---------- */
+section {
+  padding: clamp(5rem, 12vh, 10rem) var(--pad);
+}
+
+.section__heading {
+  font-size: var(--fs-h2);
+  max-width: 18ch;
+  margin: 0 auto clamp(2.5rem, 6vw, 4rem);
+  text-align: center;
+}
+
+/* ---------- Nav ---------- */
+.nav {
+  position: fixed;
+  inset: 0 0 auto 0;
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.25rem var(--pad);
+  backdrop-filter: blur(10px);
+  background: color-mix(in srgb, var(--bg) 70%, transparent);
+  border-bottom: 1px solid var(--border);
+}
+.nav__logo {
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+.nav__links {
+  display: flex;
+  gap: 1.75rem;
+  color: var(--fg-muted);
+  font-size: 0.95rem;
+}
+.nav__links a:hover {
+  color: var(--fg);
+}
+
+/* ---------- Buttons ---------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.85rem 1.6rem;
+  border-radius: 999px;
+  font-weight: 500;
+  font-size: 0.95rem;
+  transition: transform 0.25s ease, background 0.25s ease, opacity 0.25s ease;
+}
+.btn:hover {
+  transform: translateY(-2px);
+}
+.btn--primary {
+  background: var(--accent);
+  color: #001028;
+}
+.btn--ghost {
+  border: 1px solid var(--border);
+  color: var(--fg);
+}
+.btn--lg {
+  padding: 1.1rem 2.4rem;
+  font-size: 1.05rem;
+}
+
+/* ---------- Hero ---------- */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 1.25rem;
+  max-width: var(--maxw);
+  margin: 0 auto;
+}
+.hero__title {
+  font-size: var(--fs-hero);
+  letter-spacing: -0.03em;
+}
+.hero__title--muted {
+  color: var(--fg-muted);
+}
+.hero__sub {
+  max-width: 46ch;
+  color: var(--fg-muted);
+  margin-top: 0.5rem;
+}
+.hero__actions {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1.5rem;
+  flex-wrap: wrap;
+}
+.hero__scroll {
+  margin-top: auto;
+  padding-top: 3rem;
+  color: var(--fg-muted);
+  font-size: 0.85rem;
+  letter-spacing: 0.05em;
+}
+
+/* ---------- Features ---------- */
+.features {
+  max-width: var(--maxw);
+  margin: 0 auto;
+}
+.features__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.25rem;
+}
+.card {
+  padding: 2rem;
+  background: var(--bg-soft);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+.card__num {
+  color: var(--accent);
+  font-variant-numeric: tabular-nums;
+  font-size: 0.9rem;
+}
+.card h3 {
+  font-size: 1.35rem;
+}
+.card p {
+  color: var(--fg-muted);
+}
+
+/* ---------- Showcase (pinned) ---------- */
+.showcase {
+  background: linear-gradient(180deg, var(--bg) 0%, var(--bg-soft) 100%);
+}
+.showcase__sticky {
+  max-width: var(--maxw);
+  margin: 0 auto;
+  text-align: center;
+}
+.showcase__title {
+  font-size: var(--fs-h2);
+  max-width: 16ch;
+  margin: 0 auto 1rem;
+}
+.showcase__text {
+  color: var(--fg-muted);
+}
+
+/* ---------- CTA ---------- */
+.cta {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+}
+.cta__title {
+  font-size: var(--fs-h2);
+}
+
+/* ---------- Footer ---------- */
+.footer {
+  padding: 2.5rem var(--pad);
+  border-top: 1px solid var(--border);
+  color: var(--fg-muted);
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+/* ---------- Animation base states ----------
+   JS sẽ animate các phần tử này về trạng thái hiện. */
+[data-hero-line],
+[data-reveal] {
+  opacity: 0;
+  transform: translateY(28px);
+}
+
+.box {
+  width: 100px;
+  height: 100px;
+  background-color: var(--accent);
+  margin: 0 auto;
+}

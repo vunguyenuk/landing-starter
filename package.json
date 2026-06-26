@@ -1,0 +1,19 @@
+{
+  "name": "landing-starter",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Vanilla JS landing page starter — Vite + GSAP + Lenis",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "gsap": "^3.15.0",
+    "lenis": "^1.1.20"
+  },
+  "devDependencies": {
+    "vite": "^8.1.0"
+  }
+}

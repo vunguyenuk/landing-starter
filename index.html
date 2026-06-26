@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Landing Starter</title>
+  <meta name="description" content="Vanilla JS landing page — Vite + GSAP + Lenis" />
+  <link rel="stylesheet" href="/src/styles/main.css" />
+</head>
+<body>
+  <!-- ===== NAV ===== -->
+  <header class="nav">
+    <a href="#" class="nav__logo">Studio</a>
+    <nav class="nav__links">
+      <a href="#features">Features</a>
+      <a href="#showcase">Showcase</a>
+      <a href="#cta">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===== 1. HERO ===== -->
+    <section class="hero" id="hero">
+      <h1 class="hero__title" data-hero-line>Build full stack</h1>
+      <h1 class="hero__title hero__title--muted" data-hero-line>for a new economy</h1>
+      <p class="hero__sub" data-hero-line>
+        Một starter vanilla JS cho landing page hiện đại — Vite, GSAP, Lenis.
+      </p>
+      <div class="hero__actions" data-hero-line>
+        <a href="#features" class="btn btn--primary">Bắt đầu</a>
+        <a href="#showcase" class="btn btn--ghost">Xem thử</a>
+      </div>
+      <div class="hero__scroll">Cuộn xuống ↓</div>
+    </section>
+
+    <!-- ===== 2. FEATURES (scroll reveal) ===== -->
+    <section class="features" id="features">
+      <h2 class="section__heading" data-reveal>Innovation, engineered.</h2>
+      <div class="features__grid">
+        <article class="card" data-reveal>
+          <span class="card__num">01</span>
+          <h3>Ownable by design</h3>
+          <p>Mỗi block là một module riêng, dễ tái sử dụng giữa các dự án client.</p>
+        </article>
+        <article class="card" data-reveal>
+          <span class="card__num">02</span>
+          <h3>Verifiable by default</h3>
+          <p>GSAP + ScrollTrigger đã nối dây sẵn với Lenis, không lo giật khi scroll.</p>
+        </article>
+        <article class="card" data-reveal>
+          <span class="card__num">03</span>
+          <h3>Composable & scalable</h3>
+          <p>Cấu trúc tuần tự: thêm section mới chỉ cần copy một block và một file animation.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== 3. SHOWCASE (pinned parallax) ===== -->
+    <section class="showcase" id="showcase">
+      <div class="showcase__sticky">
+        <h2 class="showcase__title" data-reveal>Một nền tảng. Vô số trải nghiệm.</h2>
+        <p class="showcase__text" data-reveal>
+         <div class="box"></div>
+        </p>
+      </div>
+    </section>
+
+    <!-- ===== 4. CTA ===== -->
+    <section class="cta" id="cta">
+      <h2 class="cta__title" data-reveal>Sẵn sàng build?</h2>
+      <a href="#" class="btn btn--primary btn--lg">Liên hệ</a>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <p>© 2026 Studio — Landing Starter</p>
+  </footer>
+
+  <!-- Entry point -->
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
